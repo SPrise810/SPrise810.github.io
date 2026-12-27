@@ -1,12 +1,14 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>期末考试倒计时 · pippen</title><link rel="stylesheet" href="style.css?v=4">
-<header><strong><i id="logo"></i>考试倒计时</strong><aside><span id="today"></span><button id="theme" aria-label="切换明暗主题"></button></aside></header>
-<main><section>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pippen Study · 期末备考</title><link rel="stylesheet" href="style.css?v=27">
+<header><strong><i id="logo"></i>Pippen Study</strong><aside><span id="today"></span><button id="theme" aria-label="切换明暗主题"></button></aside></header>
+<main><section><button id="expand"></button>
 <svg class="plane" viewBox="0 0 340 240" fill="none" stroke="#292f39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
 <path d="M4 216C128 213 162 105 107 128S132 227 208 107" stroke-dasharray="7 9" stroke-width="2.5"/>
 <g transform="rotate(-9 228 90)"><path fill="#fffef9" d="M145 58L308 30 245 146 215 99 190 125 193 84Z"/><path fill="#ffbd3f" d="M193 84L308 30 215 99 190 125Z"/><path d="M215 99L308 30M190 125L205 93 308 30"/></g>
 <path fill="#ffca43" d="M125 26Q126 43 140 44Q126 45 125 61Q123 45 110 44Q123 42 125 26ZM286 151Q287 172 303 173Q288 175 286 194Q284 175 268 173Q284 171 286 151Z"/><path d="M62 99v14m-7-7h14m132 85v10m-5-5h10M151 87l-20-1m23 11-12 4"/></svg>
-<div id="label"></div><h1 id="course"></h1><div id="timer"></div><div id="info"></div></section>
-<nav><h2>考试安排</h2><div id="tabs"><button>全部</button><button>待考</button><button>已结束</button></div></nav>
-<article></article><footer>上海电力大学 · 临港校区　 /　考试拟安排，以学校正式通知为准</footer></main>
-<dialog aria-labelledby="name"><button id="close" aria-label="关闭">×</button><div id="detail"></div><button id="save">添加到日历</button></dialog>
-<script src="config.js?v=4"></script><script src="app.js?v=4"></script></html>
+<div id="label"></div><h1 id="course"></h1><div id="timer"></div><div id="info"></div><button id="auto" hidden>恢复自动切换</button></section>
+<div id="progress"><div><strong>考试进度</strong><span id="count"></span></div><div id="bars"></div></div>
+<div id="views"><button>考试安排</button><button>课程大作业</button><button>月历</button></div><div id="extras"></div><div id="schedule">
+<nav><span id="double">1 月 19 日 · 一天两考</span><div id="tabs"><button>全部</button><button>待考</button><button>已结束</button></div></nav>
+<article></article></div><dialog id="edit" aria-labelledby="taskname"><form><h2 id="taskname"></h2><label>截止时间（北京时间）<input type="datetime-local" id="due"></label><label>完成进度 <output></output><input type="range" id="pct" min="0" max="100"></label><label>备注<textarea rows="3" maxlength="1500"></textarea></label><div class="line"><button type="button" id="cancel">取消</button><button class="primary">保存</button></div></form></dialog><div id="warn" role="status"></div><footer>上海电力大学 · 临港校区　 /　考试拟安排，以学校正式通知为准</footer></main>
+<dialog aria-labelledby="name"><button id="close" aria-label="关闭">×</button><div id="detail"></div><button id="pin">设为主倒计时</button><button id="save">添加到日历</button></dialog>
+<script src="config.js?v=27"></script><script src="app.js?v=27"></script></html>
